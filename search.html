@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Profiles - JPND Matrimony</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">JPND<span class="highlight">Matrimony</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html" class="active">Search</a></li>
+                <li><a href="#">Success Stories</a></li>
+                <li><a href="#">Membership</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register Free</button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Find Your Soulmate</h1>
+            <p>10,000+ Profiles match your preferences</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="search-container">
+
+        <!-- Filters Sidebar -->
+        <aside class="filters-sidebar">
+            <div class="filter-group">
+                <div class="filter-title">Age <i class="fas fa-chevron-down"></i></div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label"><input type="checkbox"> 18 - 25</label>
+                    <label class="checkbox-label"><input type="checkbox" checked> 26 - 30</label>
+                    <label class="checkbox-label"><input type="checkbox"> 31 - 40</label>
+                    <label class="checkbox-label"><input type="checkbox"> 40+</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-title">Marital Status <i class="fas fa-chevron-down"></i></div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label"><input type="checkbox" checked> Never Married</label>
+                    <label class="checkbox-label"><input type="checkbox"> Widowed</label>
+                    <label class="checkbox-label"><input type="checkbox"> Divorced</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-title">Religion <i class="fas fa-chevron-down"></i></div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label"><input type="checkbox" checked> Hindu</label>
+                    <label class="checkbox-label"><input type="checkbox"> Christian</label>
+                    <label class="checkbox-label"><input type="checkbox"> Muslim</label>
+                </div>
+            </div>
+            <div class="filter-group">
+                <div class="filter-title">Education <i class="fas fa-chevron-down"></i></div>
+                <!-- Placeholder for more complex filters -->
+                <select style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; margin-top: 0.5rem;">
+                    <option>Any</option>
+                    <option>B.Tech / B.E</option>
+                    <option>MBA</option>
+                    <option>MBBS</option>
+                </select>
+            </div>
+            <button class="btn btn-primary btn-block mt-2">Apply Filters</button>
+        </aside>
+
+        <!-- Results Area -->
+        <section class="results-area">
+            <div class="results-header">
+                <h3>Showing Matches</h3>
+                <select class="sort-select">
+                    <option>Sort by: Relevance</option>
+                    <option>Newest First</option>
+                    <option>Age: Low to High</option>
+                </select>
+            </div>
+
+            <div class="profiles-grid">
+
+                <!-- Profile Card 1 -->
+                <article class="profile-card-h">
+                    <div class="pc-img-container">
+                        <img src="images/profile_placeholder.png" alt="Profile" class="pc-img">
+                        <span class="pc-badge badge-gold">Premium</span>
+                    </div>
+                    <div class="pc-content">
+                        <section class="pc-header">
+                            <div>
+                                <h2 class="pc-name">Siddharth Menon</h2>
+                                <span class="pc-id">ID: VM823920</span>
+                            </div>
+                            <button class="btn btn-outline" style="border-radius: 50%; padding: 0.5rem;"><i
+                                    class="far fa-heart"></i></button>
+                        </section>
+                        <div class="pc-details-grid">
+                            <div class="pc-detail-item"><i class="fas fa-birthday-cake"></i> 27 Yrs, 5'10"</div>
+                            <div class="pc-detail-item"><i class="fas fa-map-marker-alt"></i> Chennai, India</div>
+                            <div class="pc-detail-item"><i class="fas fa-graduation-cap"></i> B.Tech, MBA</div>
+                            <div class="pc-detail-item"><i class="fas fa-briefcase"></i> Software Engineer</div>
+                            <div class="pc-detail-item"><i class="fas fa-pray"></i> Hindu, Nair</div>
+                            <div class="pc-detail-item"><i class="fas fa-language"></i> Tamil, English</div>
+                        </div>
+                        <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 1rem;">
+                            "I am a software professional working in an MNC. Looking for a partner who is understanding
+                            and caring..."
+                        </p>
+                        <div class="pc-footer">
+                            <button class="btn btn-primary" onclick="requestContact()">Contact Now</button>
+                            <button class="btn btn-outline">View Full Profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Profile Card 2 -->
+                <article class="profile-card-h">
+                    <div class="pc-img-container">
+                        <!-- Reusing placeholder for now. In a real app, different images. -->
+                        <img src="images/profile_placeholder.png" alt="Profile" class="pc-img"
+                            style="filter: hue-rotate(40deg);">
+                        <span class="pc-badge" style="background: #3b82f6;">Verified</span>
+                    </div>
+                    <div class="pc-content">
+                        <section class="pc-header">
+                            <div>
+                                <h2 class="pc-name">Vikram Singh</h2>
+                                <span class="pc-id">ID: VM900123</span>
+                            </div>
+                            <button class="btn btn-outline" style="border-radius: 50%; padding: 0.5rem;"><i
+                                    class="far fa-heart"></i></button>
+                        </section>
+                        <div class="pc-details-grid">
+                            <div class="pc-detail-item"><i class="fas fa-birthday-cake"></i> 29 Yrs, 6'0"</div>
+                            <div class="pc-detail-item"><i class="fas fa-map-marker-alt"></i> Bangalore, India</div>
+                            <div class="pc-detail-item"><i class="fas fa-graduation-cap"></i> CA (Chartered Accountant)
+                            </div>
+                            <div class="pc-detail-item"><i class="fas fa-briefcase"></i> Finance Manager</div>
+                            <div class="pc-detail-item"><i class="fas fa-pray"></i> Hindu, Rajput</div>
+                            <div class="pc-detail-item"><i class="fas fa-language"></i> Hindi, English</div>
+                        </div>
+                        <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 1rem;">
+                            "Career oriented person with traditional values. Seeking a compatible life partner."
+                        </p>
+                        <div class="pc-footer">
+                            <button class="btn btn-primary" onclick="requestContact()">Contact Now</button>
+                            <button class="btn btn-outline">View Full Profile</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal (Copied from index.html concept, shared JS will handle it) -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Email / Mobile</label>
+                        <input type="text" placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Enter password">
+                    </div>
+                    <button class="btn btn-primary btn-block">Login</button>
+                    <p class="text-center mt-2">New here? <a href="#">Register Free</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        // Specific logic for contact
+        function requestContact() {
+            const user = localStorage.getItem('JPND_user');
+            if (!user) {
+                alert('Please Login to view contact details.');
+                document.getElementById('loginBtn').click(); // Trigger login modal
+            } else {
+                alert('Contact request sent successfully! The user will be notified.');
+            }
+        }
+    </script>
+</body>
+
+</html>

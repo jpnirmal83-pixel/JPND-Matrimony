@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - JPND Matrimony</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .profile-container {
+            padding: 8rem 0 3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 2rem;
+        }
+
+        .profile-img-lg {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+        }
+
+        .form-section {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: var(--font-body);
+        }
+
+        @media (max-width: 600px) {
+
+            .form-grid,
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">JPND<span class="highlight">Matrimony</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="#" class="active">My Profile</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="btn btn-outline" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container profile-container">
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <img src="images/profile_placeholder.png" alt="My Profile" class="profile-img-lg">
+            <div>
+                <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Edit Profile</h1>
+                <p>Manage your personal information and partner preferences.</p>
+                <button class="btn btn-outline mt-2" style="font-size: 0.9rem;">Change Photo</button>
+            </div>
+        </div>
+
+        <!-- Edit Form -->
+        <form class="form-section" onsubmit="saveProfile(event)">
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-dark);">Basic Information</h3>
+            <div class="form-grid">
+                <div>
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" value="User Name">
+                </div>
+                <div>
+                    <label class="form-label">Date of Birth</label>
+                    <input type="date" class="form-input" value="1995-05-15">
+                </div>
+                <div>
+                    <label class="form-label">Religion</label>
+                    <select class="form-input">
+                        <option selected>Hindu</option>
+                        <option>Christian</option>
+                        <option>Muslim</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="form-label">Marital Status</label>
+                    <select class="form-input">
+                        <option selected>Never Married</option>
+                        <option>Divorced</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="form-label">Profession</label>
+                    <input type="text" class="form-input" value="Software Engineer">
+                </div>
+                <div>
+                    <label class="form-label">City</label>
+                    <input type="text" class="form-input" value="Chennai">
+                </div>
+            </div>
+
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-dark); margin-top: 2rem;">Partner Preference</h3>
+            <div class="form-grid">
+                <div>
+                    <label class="form-label">Age Range</label>
+                    <input type="text" class="form-input" value="22 - 28">
+                </div>
+                <div>
+                    <label class="form-label">Preferred Religion</label>
+                    <input type="text" class="form-input" value="Hindu">
+                </div>
+            </div>
+
+            <button class="btn btn-primary mt-2" style="margin-top: 2rem;">Save Changes</button>
+        </form>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        function checkLogin() {
+            const user = localStorage.getItem('JPND_user');
+            if (!user) window.location.href = 'index.html';
+            else {
+                const userData = JSON.parse(user);
+                document.querySelector('input[type="text"]').value = userData.name || 'User Name';
+            }
+        }
+        checkLogin();
+
+        function logout() {
+            localStorage.removeItem('JPND_user');
+            window.location.href = 'index.html';
+        }
+
+        function saveProfile(e) {
+            e.preventDefault();
+            alert('Profile updated successfully!');
+        }
+    </script>
+</body>
+
+</html>

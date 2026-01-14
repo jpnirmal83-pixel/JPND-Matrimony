@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPND Matrimony - Find Your Perfect Match</title>
+    <meta name="description"
+        content="JPND Matrimony - The most trusted matrimony website. Find your soulmate from thousands of verified profiles. Join for free today!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">JPND<span class="highlight">Matrimony</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#sample-profiles">Sample Profiles</a></li>
+                <li><a href="#horoscope">Horoscope</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#success-stories">Testimonials</a></li>
+                <li><a href="#" onclick="openModal('payment')">Payment</a></li>
+            </ul>
+            <div class="nav-auth">
+                <div class="language-selector" style="margin-right: 1rem;">
+                    <select id="langSelect" onchange="changeLanguage()"
+                        style="padding: 0.5rem; border-radius: 4px; border: 1px solid #ddd; cursor: pointer;">
+                        <option value="en">English</option>
+                        <option value="ta">Tamil</option>
+                    </select>
+                </div>
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register Free</button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Your Forever <span class="cursive-text">Starts Here</span></h1>
+                <p>The most trusted platform to find your perfect partner tailored to your preferences, culture, and
+                    values.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10L+</span>
+                        <span class="stat-label">Profiles</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50k+</span>
+                        <span class="stat-label">Weddings</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Search Widget -->
+            <div class="search-widget">
+                <div class="widget-header">
+                    <h3>Find your Soulmate</h3>
+                </div>
+                <form class="widget-form">
+                    <div class="form-group">
+                        <label>I'm looking for a</label>
+                        <select id="lookingFor">
+                            <option value="bride">Woman</option>
+                            <option value="groom">Man</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <div class="age-range">
+                            <select id="minAge">
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22" selected>22</option>
+                                <option value="23">23</option>
+                            </select>
+                            <span>to</span>
+                            <select id="maxAge">
+                                <option value="25">25</option>
+                                <option value="26">26</option>
+                                <option value="27" selected>27</option>
+                                <option value="30">30</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Religion</label>
+                        <select id="religion">
+                            <option value="hindu">Hindu</option>
+                            <option value="christian">Christian</option>
+                            <option value="muslim">Muslim</option>
+                            <option value="sikh">Sikh</option>
+                            <option value="jain">Jain</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mother Tongue</label>
+                        <select id="motherTongue">
+                            <option value="tamil">Tamil</option>
+                            <option value="english">English</option>
+                            <option value="hindi">Hindi</option>
+                            <option value="malayalam">Malayalam</option>
+                            <option value="telugu">Telugu</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-block" onclick="window.openModal('register')">Let's
+                        Begin</button>
+                    <!-- Note: In a real app, this would submit or navigate to search results -->
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Success Stories -->
+    <section class="section section-stories" id="success-stories">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Happy Stories</h2>
+                <div class="divider"></div>
+                <p>Real couples, real love. Be the next success story.</p>
+            </div>
+            <div class="stories-grid">
+                <!-- Story Card 1 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/happy_story_new_1.png" alt="Arjun & Sneha"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Arjun & Sneha</h4>
+                        <p>"We met on Varam in 2024. It was instant click! Thanks for helping us find each other."</p>
+                    </div>
+                </div>
+                <!-- Story Card 2 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/happy_story_new_2.png" alt="Rohan & Meera"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Rohan & Meera</h4>
+                        <p>"The filters helped me find someone with the same values. Highly recommended!"</p>
+                    </div>
+                </div>
+                <!-- Story Card 3 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/happy_story_new_3.png" alt="Priya & Karthik"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Priya & Karthik</h4>
+                        <p>"My parents found Karthik's profile. Simple, easy to use, and genuine profiles."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Profiles Section -->
+    <section class="section" id="sample-profiles">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Sample Profiles</h2>
+                <div class="divider"></div>
+                <p>Browse through our verified members looking for a life partner.</p>
+            </div>
+            <div class="stories-grid">
+                <!-- Sample 1 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/profile_placeholder.png" alt="Profile"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Manoj Kumar</h4>
+                        <p>28 Yrs, Software Engineer</p>
+                        <p class="text-xs text-muted">Chennai, Tamil Nadu</p>
+                    </div>
+                </div>
+                <!-- Sample 2 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/profile_divya_new.png" alt="Divya S"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Divya S</h4>
+                        <p>25 Yrs, Doctor</p>
+                        <p class="text-xs text-muted">Bangalore, Karnataka</p>
+                    </div>
+                </div>
+                <!-- Sample 3 -->
+                <div class="story-card">
+                    <div class="story-img">
+                        <img src="images/profile_karthik_new.png" alt="Karthik R"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="story-content">
+                        <h4>Karthik R</h4>
+                        <p>29 Yrs, Architect</p>
+                        <p class="text-xs text-muted">Hyderabad, Telangana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horoscope Section -->
+    <section class="section bg-light" id="horoscope">
+        <div class="container text-center">
+            <div class="section-header">
+                <h2>Horoscope Matching</h2>
+                <div class="divider"></div>
+                <p>Ensure a star-studded union with our premium horoscope matching service.</p>
+            </div>
+            <div
+                style="max-width: 600px; margin: 0 auto; padding: 2rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <i class="fas fa-star-and-crescent" style="font-size: 3rem; color: #d4af37; margin-bottom: 1rem;"></i>
+                <h3>Check Compatibility</h3>
+                <p>Enter details to get a free compatibility report.</p>
+                <button class="btn btn-primary mt-2">Check Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container" style="max-width: 800px;">
+            <div class="section-header text-center">
+                <h2>Frequently Asked Questions</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">Is registration free?</h4>
+                <p style="color: #64748b;">Yes, registration is completely free. You can create a profile and browse
+                    matches.</p>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">How do I contact other members?</h4>
+                <p style="color: #64748b;">You can express interest for free. To view contact numbers, you need a
+                    premium membership.</p>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">Is my data safe?</h4>
+                <p style="color: #64748b;">Absolutely. We use advanced encryption and strict privacy controls to keep
+                    your data safe.</p>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">Can I edit my profile later?</h4>
+                <p style="color: #64748b;">Yes, you can update your profile details and preferences at any time from
+                    your dashboard.</p>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">How does horoscope matching work?</h4>
+                <p style="color: #64748b;">Our system uses traditional Vedic astrology principles to check compatibility
+                    based on birth details.</p>
+            </div>
+            <div class="faq-item"
+                style="margin-bottom: 1.5rem; background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 0.5rem; color: #1e293b;">What payment methods are accepted?</h4>
+                <p style="color: #64748b;">We accept all major credit/debit cards, Net Banking, and UPI payments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>How It Works</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+                    <h3>Register</h3>
+                    <p>Create your profile for free in seconds.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-search"></i></div>
+                    <h3>Connect</h3>
+                    <p>Search tailored profiles and connect.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Interact</h3>
+                    <p>Chat and get to know each other.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Success</h3>
+                    <p>Find your perfect match and celebrate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>JPND Matrimony</h3>
+                <p>JPND Matrimony - The most trusted matrimony service.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Help & Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Success Stories</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Contact Section (Hidden by default or linked) -->
+        <div id="contact-details" class="container"
+            style="padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.1); color: #94a3b8; text-align: center;">
+            <h4 style="color: var(--accent); margin-bottom: 1rem;">Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> sample@gmail.com | sample1@gmail.com</p>
+            <p><i class="fas fa-phone"></i> 4444789222 | 5940109777</p>
+            <p><i class="fas fa-map-marker-alt"></i> No:007 rocky garden 01 Street, randy city-123456.</p>
+            <div class="social-links" style="justify-content: center; margin-top: 1rem;">
+                <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+                <a href="https://whatsapp.com"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://maps.google.com"><i class="fas fa-map-marked-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 JPND Matrimony. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal (Placeholder for now) -->
+    <!-- Login/Register Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content" style="max-width: 600px; max-height: 90vh; overflow-y: auto;">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+            </div>
+            <div class="modal-body">
+                <!-- Login Form -->
+                <form id="loginForm" style="display: block;">
+                    <div class="form-group">
+                        <label>Email / Mobile</label>
+                        <input type="text" placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Enter password">
+                    </div>
+                    <button class="btn btn-primary btn-block">Login</button>
+                    <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                        <a href="admin_login.html" style="font-size: 0.9rem; color: var(--primary);">Admin Login</a>
+                        <p style="font-size: 0.9rem;">New here? <a href="#" onclick="toggleAuth(event)">Register
+                                Free</a></p>
+                    </div>
+                </form>
+
+                <!-- Register Form -->
+                <form id="registerForm" style="display: none;">
+                    <div class="form-grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label>Profile Created For</label>
+                            <select id="regProfileFor">
+                                <option value="self">Self</option>
+                                <option value="son">Son</option>
+                                <option value="daughter">Daughter</option>
+                                <option value="brother">Brother</option>
+                                <option value="sister">Sister</option>
+                                <option value="friend">Friend</option>
+                                <option value="relative">Relative</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Full Name" name="fullName">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Enter Email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="Create Password" name="password">
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile Number</label>
+                            <input type="tel" placeholder="Mobile Number" name="mobile">
+                        </div>
+                        <div class="form-group">
+                            <label>Gender</label>
+                            <select>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Birth</label>
+                            <input type="date">
+                        </div>
+                        <div class="form-group">
+                            <label>Father's Name</label>
+                            <input type="text" placeholder="Father's Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Mother's Name</label>
+                            <input type="text" placeholder="Mother's Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Religion</label>
+                            <select>
+                                <option value="hindu">Hindu</option>
+                                <option value="christian">Christian</option>
+                                <option value="muslim">Muslim</option>
+                                <option value="sikh">Sikh</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Caste</label>
+                            <input type="text" placeholder="Caste">
+                        </div>
+                        <div class="form-group">
+                            <label>Marital Status</label>
+                            <select>
+                                <option value="single">Never Married</option>
+                                <option value="divorced">Divorced</option>
+                                <option value="widowed">Widowed</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Education</label>
+                            <select>
+                                <option value="btech">B.Tech / B.E</option>
+                                <option value="mtech">M.Tech / M.E</option>
+                                <option value="degree">Degree</option>
+                                <option value="mba">MBA</option>
+                                <option value="phd">PhD</option>
+                                <option value="highschool">High School</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Occupation</label>
+                            <input type="text" placeholder="Occupation">
+                        </div>
+                        <div class="form-group">
+                            <label>Location</label>
+                            <input type="text" placeholder="City, Country">
+                        </div>
+                        <div class="form-group">
+                            <label>Membership Type</label>
+                            <select>
+                                <option value="free">Free</option>
+                                <option value="silver">Silver</option>
+                                <option value="gold">Gold</option>
+                                <option value="platinum">Platinum</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block mt-2">Create Account</button>
+                    <p class="text-center mt-2">Already user? <a href="#" onclick="toggleAuth(event)">Login</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Payment Options</h2>
+            </div>
+            <div class="modal-body text-center">
+                <div style="margin-bottom: 2rem;">
+                    <h4 style="color: var(--primary-dark); margin-bottom: 1rem;">Scan to Pay</h4>
+                    <!-- Using QuickChart API for reliable QR generation with 1 Rupee Demo Amount -->
+                    <img src="https://quickchart.io/qr?text=upi%3A%2F%2Fpay%3Fpa%3D9876543210%40sbi%26pn%3DJaiprakash%2520J%26am%3D1.00%26cu%3DINR&size=200"
+                        alt="UPI QR Code"
+                        style="width: 200px; border: 1px solid #ddd; padding: 10px; border-radius: 8px;">
+                    <p style="margin-top: 0.5rem; font-weight: 500;">UPI Payments Accepted</p>
+                </div>
+
+                <div class="bank-details"
+                    style="text-align: left; background: #f8fafc; padding: 1.5rem; border-radius: 12px; border: 1px solid #e2e8f0;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <i class="fas fa-university" style="font-size: 2rem; color: #0077b5;"></i>
+                        <!-- Placeholder for SBI Logo which is text based here as requested -->
+                        <div>
+                            <h4 style="margin: 0;">State Bank of India (SBIA)</h4>
+                            <span style="font-size: 0.85rem; color: #64748b;">KK Nagar Branch</span>
+                        </div>
+                    </div>
+                    <div style="font-size: 0.95rem; line-height: 1.8;">
+                        <p><strong>Account Name:</strong> Jaiprakash J</p>
+                        <p><strong>Account No:</strong> 123456789000</p>
+                        <p><strong>IFSC Code:</strong> SBOA0001234</p>
+                        <p><strong>Location:</strong> Chennai-612345</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
